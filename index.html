@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quantum Aurora Prime — The Frontier of Future Intelligence</title>
+
+<meta name="description" content="Quantum Aurora Prime — a cinematic, responsive, single-file website exploring the next frontier of intelligence, physics, creativity, and human potential." />
+<meta name="theme-color" content="#0a0f1f" />
+
+<!-- OpenGraph -->
+<meta property="og:title" content="Quantum Aurora Prime" />
+<meta property="og:description" content="A fully responsive cinematic experience exploring the frontier of intelligence and physics." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAAB" />
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "name": "Quantum Aurora Prime",
+ "description": "A fully responsive cinematic conceptual experience exploring next-era intelligence and physics.",
+ "author": "Quantum Aurora Initiative",
+ "genre": "Science, Technology, Future Systems"
+}
+</script>
+
+<style>
+    :root {
+        --bg: #050914;
+        --fg: #ecf3ff;
+        --accent1: #4aa3ff;
+        --accent2: #8a5dff;
+        --glass: rgba(255,255,255,0.06);
+        --blur: blur(16px);
+        --radius: 18px;
+        --maxw: 1300px;
+        --gradient: linear-gradient(135deg, var(--accent1), var(--accent2));
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: system-ui, sans-serif;
+    }
+
+    body {
+        background: var(--bg);
+        color: var(--fg);
+        overflow-x: hidden;
+        line-height: 1.6;
+    }
+
+    header {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: clamp(2rem, 4vw, 4rem);
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    header h1 {
+        font-size: clamp(2.5rem, 6vw, 6rem);
+        background: var(--gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 1rem;
+        font-weight: 700;
+    }
+
+    header p {
+        font-size: clamp(1.1rem, 2vw, 1.8rem);
+        max-width: 800px;
+        opacity: 0.85;
+    }
+
+    /* Aurora waves */
+    .aurora {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+    }
+
+    .wave {
+        position: absolute;
+        width: 160%;
+        height: 160%;
+        top: -30%;
+        left: -30%;
+        background: radial-gradient(circle at 50% 50%, var(--accent1), transparent 70%);
+        animation: drift 14s infinite ease-in-out;
+        opacity: 0.15;
+        transform-origin: center;
+        filter: blur(120px);
+    }
+
+    .wave:nth-child(2) {
+        background: radial-gradient(circle at 50% 50%, var(--accent2), transparent 70%);
+        animation-duration: 20s;
+        opacity: 0.18;
+    }
+
+    @keyframes drift {
+        0% { transform: scale(1) translateY(-2%); }
+        50% { transform: scale(1.35) translateY(4%); }
+        100% { transform: scale(1) translateY(-2%); }
+    }
+
+    /* Section styling */
+    section {
+        max-width: var(--maxw);
+        margin: auto;
+        padding: clamp(3rem, 5vw, 6rem);
+    }
+
+    .card-grid {
+        display: grid;
+        gap: 2rem;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        margin-top: 2rem;
+    }
+
+    .card {
+        padding: 2rem;
+        background: var(--glass);
+        backdrop-filter: var(--blur);
+        border-radius: var(--radius);
+        border: 1px solid rgba(255,255,255,0.1);
+        transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .card:hover {
+        transform: translateY(-8px);
+        border-color: var(--accent1);
+    }
+
+    h2 {
+        font-size: clamp(1.8rem, 3vw, 2.8rem);
+        margin-bottom: 1rem;
+        background: var(--gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 2rem;
+        padding: 1rem 2rem;
+        border-radius: var(--radius);
+        background: var(--gradient);
+        color: white;
+        font-weight: 600;
+        font-size: 1.1rem;
+        text-align: center;
+        transition: transform 0.2s ease;
+        cursor: pointer;
+        touch-action: manipulation;
+    }
+    .btn:hover {
+        transform: scale(1.06);
+    }
+
+    footer {
+        padding: 2rem;
+        text-align: center;
+        opacity: 0.6;
+        font-size: 0.9rem;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="aurora">
+        <div class="wave"></div>
+        <div class="wave"></div>
+    </div>
+
+    <h1>Quantum Aurora Prime</h1>
+    <p>Welcome to a new frontier — where intelligence, physics, art, and future-systems converge into a single cinematic experience. Everything you see on this page is built in one file, fully responsive, entirely handcrafted.</p>
+</header>
+
+<section>
+    <h2>The Architecture of Tomorrow</h2>
+    <p>Quantum Aurora Prime explores the conceptual architecture of future intelligence — how awareness, physics, creativity, information flow, and advanced reasoning frameworks merge to produce the next horizon of possibility.</p>
+    
+    <div class="card-grid">
+        <div class="card">
+            <h3>Adaptive Intelligence</h3>
+            <p>Systems that evolve, refine, and restructure themselves through pure information gradients — no boundaries, no limits.</p>
+        </div>
+        <div class="card">
+            <h3>Physics of Awareness</h3>
+            <p>Investigating the foundational structures linking energy, information, and coherent awareness fields.</p>
+        </div>
+        <div class="card">
+            <h3>Creative Singularity</h3>
+            <p>Where imagination becomes a computational primitive, enabling infinite generative design.</p>
+        </div>
+    </div>
+
+    <a class="btn" onclick="scrollToSection()">Explore Deeper</a>
+</section>
+
+<section id="deep">
+    <h2>The Deep Continuum</h2>
+    <p>The deeper layers of the continuum reveal a universe governed not by chaos, but by elegant equilibrium: energy, information, and awareness moving in perfect unison.</p>
+</section>
+
+<footer>
+    Quantum Aurora Prime © 2025 — Future Systems Initiative
+</footer>
+
+<script>
+    function scrollToSection() {
+        document.getElementById('deep').scrollIntoView({ behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
